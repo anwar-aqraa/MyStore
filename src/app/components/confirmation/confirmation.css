@@ -1,0 +1,49 @@
+.success {
+  text-align: center;
+  margin-top: 100px;
+  padding: 40px;
+}
+
+h1 {
+  color: #00b894;
+  font-size: 40px;
+}
+
+h2 {
+  margin-top: 10px;
+}
+
+.total {
+  font-size: 20px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #0984e3, #74b9ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(9, 132, 227, 0.25);
+}
+
+.back:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(9, 132, 227, 0.35);
+}
+
+.back:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 10px rgba(9, 132, 227, 0.2);
+}

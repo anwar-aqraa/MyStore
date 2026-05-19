@@ -1,0 +1,63 @@
+<div class="cart">
+
+  <h1>Shopping Cart</h1>
+
+  <div class="item" *ngFor="let item of items; let i = index">
+
+    <!-- Image -->
+    <img [src]="item.url" class="img">
+
+    <!-- Info -->
+    <div class="info">
+
+      <h3>{{ item.name }}</h3>
+
+      <!-- Quantity controls -->
+<div class="qty">
+
+  <button (click)="decreaseQty(i)">
+    -
+  </button>
+
+  <input
+    type="number"
+    [(ngModel)]="item.quantity"
+    (ngModelChange)="updateQuantity(i)"
+    min="1"
+  >
+
+  <button (click)="increaseQty(i)">
+    +
+  </button>
+
+</div>
+
+      <p class="sub">
+        Subtotal: ${{ item.price * (item.quantity || 1) }}
+      </p>
+
+    </div>
+
+    <!-- Price + remove -->
+    <div class="right">
+
+      <strong>${{ item.price }}</strong>
+      
+
+      <button (click)="removeItem(i)">
+        Remove
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="total">
+    Total: ${{ total }}
+  </div>
+
+  <a routerLink="/checkout" class="checkout">
+    Proceed to Checkout
+  </a>
+
+</div>

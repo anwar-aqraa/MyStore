@@ -1,0 +1,7 @@
+<div class="products">
+<app-product-item
+  *ngFor="let product of products"
+  [product]="product"
+  (addProduct)="addToCart($event)">
+</app-product-item>
+</div>

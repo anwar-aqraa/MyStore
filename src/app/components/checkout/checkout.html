@@ -1,0 +1,44 @@
+<div class="checkout">
+
+  <h1>Checkout</h1>
+
+  <div class="form">
+
+    <input
+      type="text"
+      placeholder="Full Name"
+      [(ngModel)]="fullName"
+    />
+
+    <small *ngIf="fullName.length > 0 && fullName.length < 3">
+      Name must be at least 3 characters
+    </small>
+
+    <input
+      type="text"
+      placeholder="Address"
+      [(ngModel)]="address"
+    />
+
+    <small *ngIf="address.length > 0 && address.length < 5">
+      Address is too short
+    </small>
+
+    <input
+      type="text"
+      placeholder="Credit Card (16 digits)"
+      [(ngModel)]="creditCard"
+      maxlength="16"
+    />
+
+    <small *ngIf="creditCard.length > 0 && !isValidCard()">
+      Credit card must be exactly 16 digits
+    </small>
+
+    <button (click)="submitForm()" [disabled]="!isFormValid()">
+      Submit Order
+    </button>
+
+  </div>
+
+</div>

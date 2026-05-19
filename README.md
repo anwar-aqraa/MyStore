@@ -1,59 +1,65 @@
-# Mystore
+## MyStore Project Overview
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
+MyStore is an Angular application that allows users to view a list of available products, add products to a shopping cart, and complete the checkout process.
 
-## Development server
+## Getting Started
 
-To start a local development server, run:
+To use this project, simply merge the provided folders into the root directory of your Angular application generated using the Angular CLI.
 
-```bash
-ng serve
-```
+After that, install dependencies and run the development server.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Project Instructions
+Project Introduction: MyStore
 
-## Code scaffolding
+You have completed the course and learned how to build a single-page application that provides a rich and dynamic user experience on the web.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+To demonstrate your skills, you will build an e-commerce application that allows users to browse products, add items to a shopping cart, and complete a checkout process.
 
-```bash
-ng generate component component-name
-```
+## How will this help your career?
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Modern web applications rely heavily on CRUD operations and API-based data management. Applications such as e-commerce platforms and social media apps require the ability to create, read, update, and delete data dynamically.
 
-```bash
-ng generate --help
-```
+This project helps strengthen your ability to build real-world Angular applications that handle user interaction and dynamic data flow.
 
-## Building
+## Before you begin
 
-To build the project run:
+Before starting development, consider the following questions:
 
-```bash
-ng build
-```
+How will data be fetched and displayed from an API or local JSON file?
+How should the application be structured into components?
+How can user input be collected and managed effectively?
+How does Angular handle events and user interactions?
+How can TypeScript models improve data structure and consistency?
+How can data be shared between components?
+What is the best approach for routing in a single-page application?
+## Starter Code
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The Angular CLI allows you to quickly scaffold a new application and generate all required components, services, and modules.
 
-## Running unit tests
+You may also use the provided starter files, including styles and a data.json file.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+To use them, merge the folders into the root directory of your Angular project.
 
-```bash
-ng test
-```
+## Project Features
 
-## Running end-to-end tests
+Your application should include the following features:
 
-For end-to-end (e2e) testing, run:
+A product list page displaying all available products
+A product details page with more information about a selected product
+A shopping cart page showing selected products
+A checkout form to collect user information (name, address, payment details)
+An order confirmation page displayed after successful checkout
+## Development Strategy
 
-```bash
-ng e2e
-```
+You may follow this suggested workflow:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Scaffold the Angular application using Angular CLI and install dependencies.
+Generate the product list component as the main landing page.
+Implement product list logic and template to display products dynamically.
+Design a clear component hierarchy for the application.
+Create a TypeScript model for product data to ensure type safety.
+Generate services to handle data fetching and cart management.
+Load product data from an API or local data.json file.
+Create additional components and manage communication between them.
+Implement routing between pages using Angular Router.
+Add client-side form validation to ensure valid user input during checkout.

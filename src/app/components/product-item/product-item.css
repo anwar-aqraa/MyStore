@@ -1,0 +1,86 @@
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  padding: 15px;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h2 {
+  font-size: 17px;
+  margin: 12px 0 6px;
+  color: #222;
+}
+
+.card p {
+  color: #00b894;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card button {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.card button:hover {
+  background: #019170;
+  transform: scale(1.02);
+}
+
+.card a {
+  display: block;
+  margin-top: 10px;
+  color: #0984e3;
+  font-size: 14px;
+}
+
+/* quantity controls */
+.qty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.qty button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #f1f1f1;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  color: black;
+  
+}
+
+.qty button:hover {
+  background: #e0e0e0;
+  transform: scale(1.05);
+}
+

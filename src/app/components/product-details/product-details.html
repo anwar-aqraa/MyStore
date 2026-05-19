@@ -1,0 +1,37 @@
+<div *ngIf="product as p; else loading" class="card">
+
+  <img [src]="p.url">
+
+  <h1>{{ p.name }}</h1>
+
+  <h2>${{ p.price }}</h2>
+
+  <p>{{ p.description }}</p>
+
+  <!-- Quantity -->
+  <div class="qty">
+    <button (click)="decrease()">-</button>
+
+    <span>{{ quantity }}</span>
+
+    <button (click)="increase()">+</button>
+  </div>
+
+  <!-- Actions -->
+  <div class="actions">
+
+    <button class="add" (click)="addToCart()">
+      Add to Cart
+    </button>
+
+    <button class="back" (click)="goBack()">
+      ← Back to Products
+    </button>
+
+  </div>
+
+</div>
+
+<ng-template #loading>
+  <h2>Loading product...</h2>
+</ng-template>
